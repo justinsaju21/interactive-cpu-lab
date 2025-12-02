@@ -1,7 +1,7 @@
 import streamlit as st
 
 st.set_page_config(
-    page_title="Unit 4: Control & Pipelining",
+    page_title="Control & Pipelining",
     page_icon="🎓",
     layout="wide"
 )
@@ -44,7 +44,7 @@ st.markdown("""
 # Header
 st.markdown("""
 <div class="main-header">
-    <h1>🎓 Unit 4: Control Unit & Pipelining Lab</h1>
+    <h1>🎓 Control Unit & Pipelining Lab</h1>
     <p style="font-size: 18px; margin-top: 10px;">An Interactive Platform for Computer Architecture Education</p>
 </div>
 """, unsafe_allow_html=True)
